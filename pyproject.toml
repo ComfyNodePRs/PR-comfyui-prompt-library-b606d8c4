@@ -5,6 +5,9 @@ license = { file = "LICENSE.txt" }
 description = "A template-based prompt library and weighted prompt editor for ComfyUI"
 requires-python = ">=3.9"
 
+[project.urls]
+Repository = "https://github.com/anogpt/comfyui-prompt-library"
+
 [tool.comfy]
 PublisherId = "anogpt"
 DisplayName = "Prompt Library"
