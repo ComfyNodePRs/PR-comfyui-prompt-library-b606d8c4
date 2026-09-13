@@ -6,6 +6,6 @@ description = "A template-based prompt library and weighted prompt editor for Co
 requires-python = ">=3.9"
 
 [tool.comfy]
-PublisherId = "local"
+PublisherId = "anogpt"
 DisplayName = "Prompt Library"
 Icon = "prompt"
